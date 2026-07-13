@@ -1,0 +1,22 @@
+{
+    "modelo": "XGBoost sobre diferenças semanais",
+    "variavel_dependente": "variacao_preco",
+    "reconstrucao_preco": "preco_previsto = preco_anterior + variacao_prevista",
+    "parametros": {
+        "n_estimators": 200,
+        "learning_rate": 0.03,
+        "max_depth": 2,
+        "min_child_weight": 5.0,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 1.0
+    },
+    "periodo_treino_inicio": "2010-01-11",
+    "periodo_treino_fim": "2024-12-30",
+    "periodo_teste_inicio": "2025-01-06",
+    "periodo_teste_fim": "2025-12-22",
+    "n_observacoes_treino": 782,
+    "n_observacoes_teste": 51,
+    "n_variaveis_explicativas": 34,
+    "seed": 42
+}

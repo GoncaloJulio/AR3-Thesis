@@ -1,0 +1,21 @@
+{
+    "modelo": "TimeGPT-1",
+    "tipo_modelo": "Foundation model para séries temporais",
+    "formulacao": "Univariada",
+    "modo_avaliacao": "Walk-forward",
+    "horizonte": "1 semana",
+    "frequencia": "W-MON",
+    "periodo_historico_final_inicio": "2009-01-05",
+    "periodo_historico_final_fim": "2024-12-30",
+    "periodo_teste_inicio": "2025-01-06",
+    "periodo_teste_fim": "2025-12-22",
+    "n_observacoes_historico_final": 835,
+    "n_observacoes_teste": 51,
+    "MAE_teste_2025": 10.4789194117647,
+    "RMSE_teste_2025": 13.265798832961611,
+    "MAPE_teste_2025": 1.6230215532004835,
+    "erro_medio_2025": 1.3418833333333315,
+    "erro_mediano_2025": -0.161200000000008,
+    "subestimacoes_2025": 25,
+    "sobrestimacoes_2025": 26
+}
